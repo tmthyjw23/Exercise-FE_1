@@ -1,7 +1,9 @@
-const typeEffect = () => {
+const TypeEffect = ({title}) => {
     return (
-        <div>
-            Ini Adalah 
-        </div>
+        <> 
+            {title}
+        </>
     )
 }
+
+export default TypeEffect;

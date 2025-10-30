@@ -3,8 +3,8 @@ import Logo from "./Logo";
 
 const Header = () => {
     return (
-        <div className="bg-gray-500 ">
-            <nav class="flex items-center justify-between bg-gray-900 text-white px-6 py-4 shadow-md">
+        <div>
+            <nav class="flex items-center justify-between backdrop-blur-md bg-white/10 text-white px-8 py-3 border-b border-white/20">
             <Logo alt='Logo'/>
             <Generations title= 'Gen'/>
             </nav>

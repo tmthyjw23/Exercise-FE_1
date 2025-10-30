@@ -5,7 +5,7 @@ import Gen4 from './Gen4'
 
 const Generations = ({ title }) => {
     return (
-        <div className='lg:flex lg:gap-x-12 bg-blue-600 rounded-md px-1.5'>
+        <div className='lg:flex lg:gap-x-12 font-sans'>
             <Gen1 title= {`${title} -  1`}/>
             <Gen2 title= {`${title} -  2`}/>
             <Gen3 title= {`${title} -  3`}/>

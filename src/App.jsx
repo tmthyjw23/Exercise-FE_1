@@ -1,14 +1,14 @@
 import Header from './Components/Header'
-// import Home from './Components/Home'
-// import Footer from './Components/Footer'
+import Home from './Components/Home'
+import Footer from './Components/Footer'
 
 const App = () => {
   return (
-    <>
+    <div className='bg-gray-600 '>
       <Header />
-      {/* <Home />
-      <Footer /> */}
-    </>
+      <Home />
+      <Footer title= 'Footer'/>
+    </div>
   )
 }
 
